@@ -68,4 +68,5 @@ The business can use these predictions to:
 
 ## Project Notebook
 
-[View Task 2 Notebook](Edvyro-Task-2-Model-Comparison/Edvyro_Task2_Model_Comparison.ipynb)
+[View Task 2 Notebook](Edvyro_Task2_Model_Comparison.ipynb)
+
